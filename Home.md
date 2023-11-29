@@ -12,6 +12,8 @@ Crucible Bot is a Discord Bot that will take user submitted Screenshots and reco
 # Counter Command:
 * Crucible Bot is able to provide counter information based on user submitted Crucible Data from the Google Sheet. 
 * the prefix is hardcoded to ! mark. The command is !counter. This command takes two arguments. 
+* You can also enclose your team search with double quotes for explicit search. For Example, "Gamma" will return counters only against a full Gamma team. 
+* otherwise !counter Gamma in the example below can return gamma/dorm & gamma/apoc etc. 
   * !counter (team name) (room Number)
     * For example : !counter Gamma 1
       * This will yield top 10 counter information for attacking Gamma in Stage 1 only. 
